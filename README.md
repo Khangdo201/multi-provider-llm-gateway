@@ -231,7 +231,7 @@ See ai_prompt_log.md and the audit directory for details.
 Both providers have been successfully demonstrated through
 the local Streamlit interface.
 
-Video link: Pending recording.
+Video link: https://youtu.be/ZUewBSqpHsY
 
 
 
@@ -258,4 +258,5 @@ YouTube: https://youtu.be/ZUewBSqpHsY
 Duration: 5 minutes 22 seconds
 
 The video demonstrates the project architecture, AI audit, OpenAI and Anthropic streaming, real-time telemetry, error handling, and automated testing.
+
 
