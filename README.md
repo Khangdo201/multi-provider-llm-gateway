@@ -234,3 +234,17 @@ the local Streamlit interface.
 Video link: Pending recording.
 
 
+
+## Live Cloud Deployment
+
+Application URL: https://khang-llm-gateway.streamlit.app
+
+Hosting: Streamlit Community Cloud
+Python version: 3.12
+Deployment verified: December 12, 2026
+
+Both OpenAI GPT-4o mini and Anthropic Claude Haiku 4.5 successfully generated responses with live telemetry in the cloud environment.
+
+Cloud deployment is the selected deployment method. Docker configuration is included as an alternative but was not verified due to Windows WSL2 virtualization errors.
+
+API credentials are configured through Streamlit Secrets and are not committed to GitHub.
