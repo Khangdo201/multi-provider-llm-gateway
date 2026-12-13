@@ -248,3 +248,14 @@ Both OpenAI GPT-4o mini and Anthropic Claude Haiku 4.5 successfully generated re
 Cloud deployment is the selected deployment method. Docker configuration is included as an alternative but was not verified due to Windows WSL2 virtualization errors.
 
 API credentials are configured through Streamlit Secrets and are not committed to GitHub.
+
+## Video Demonstration
+
+Student: Khang The Do
+
+YouTube: https://youtu.be/ZUewBSqpHsY
+
+Duration: 5 minutes 22 seconds
+
+The video demonstrates the project architecture, AI audit, OpenAI and Anthropic streaming, real-time telemetry, error handling, and automated testing.
+
