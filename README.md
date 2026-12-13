@@ -128,11 +128,11 @@ Configured standard prices in USD per million tokens:
 
 Pricing sources:
 
-- https://platform.openai.com/pricing/
+- https://developers.openai.com/api/docs/pricing?latest-pricing-expanded=true
 - https://platform.claude.com/docs/en/about-claude/pricing
 
 Prices are configurable in src/pricing.py.
-The OpenAI legacy model rates require current confirmation.
+OpenAI standard pricing verified on December 12, 2026. GPT-4o and GPT-4o mini are deprecated models.
 
 Cost formula:
 
@@ -232,4 +232,5 @@ Both providers have been successfully demonstrated through
 the local Streamlit interface.
 
 Video link: Pending recording.
+
 
