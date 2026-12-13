@@ -1,4 +1,9 @@
-﻿import asyncio
+﻿import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import asyncio
 import streamlit as st
 
 from src.gateway import (
@@ -180,4 +185,5 @@ st.divider()
 st.caption(
     "AD Application Development | Khang The Do"
 )
+
 
